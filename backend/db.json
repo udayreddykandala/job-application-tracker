@@ -1,0 +1,18 @@
+{
+  "applications": [
+    {
+      "job_title": "hi",
+      "company": "hi",
+      "resume_link": "/uploads/resume_6372b25d891c4278886655f0a18d1a48.docx",
+      "date_applied": "2025-08-22",
+      "status": "Applied"
+    },
+    {
+      "job_title": "hi",
+      "company": "hi",
+      "resume_link": "/uploads/resume_95e8bdd6eb494a849f440258a51339e6.docx",
+      "date_applied": "2025-08-22",
+      "status": "Applied"
+    }
+  ]
+}
