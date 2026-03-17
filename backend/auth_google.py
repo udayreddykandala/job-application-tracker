@@ -16,7 +16,7 @@ CLIENT_SECRET = OAUTH_WEB["client_secret"]
 # ❗ Use the special redirect for popup code flow
 REDIRECT_URI = "postmessage"
 
-JWT_SECRET = os.environ.get("JWT_SECRET", "change-me-please-very-long")
+JWT_SECRET = os.environ.get("JWT_SECRET", "change-this-to-a-long-random-secret")
 SCOPES = [
     "openid", "email", "profile",
     "https://www.googleapis.com/auth/drive.file",
@@ -26,7 +26,7 @@ SCOPES = [
 USER_TOKENS = {}
 
 def _jwt_for_user(email: str) -> str:
-    payload = {"sub": email, "iat": int(time.time())}
+    payload = {"sub": email, "iat": int(time.time()), "exp": int(time.time()) + 86400 * 7}
     return jwt.encode(payload, JWT_SECRET, algorithm="HS256")
 
 import requests
